@@ -104,7 +104,7 @@ const getCommentReplies = asyncHandler(async (req, res, next) => {
         },
         {
             $lookup: {
-                from: 'comments',
+                from: 'comments',  
                 localField: '_id',
                 foreignField: 'replyOf',
                 as: 'Replies'
